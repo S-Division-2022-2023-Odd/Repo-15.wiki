@@ -42,4 +42,12 @@
    ## PROBLEM DEFINITION FOR CONSTRAINTS
       
  Automatic Tilak applying bot machine that can apply Tilak (a type of mark or symbol often used in Hindu ceremonies) quickly and efficiently. The machine should have dimensions of 2 feet by 2 feet by 2 feet and be able to apply 200 ml of Tilak in less than 30 seconds. You have a budget of less than 4,000 and a timeline of three months to build the device.
+
+  ## FUNCTION
+   * Bot contains indicator to show on and off
+   * it applies Tilak to forehead
+   
+  ## PROBLEM DEFINATION FOR FUNCTION 
+   An automatic Tilak apply bot is a machine or device that is designed to automatically apply Tilak to a person's forehead. The bot may include an indicator to show whether it is currently on or off. It may also have other features or functions, such as the ability to adjust the amount or type of Tilak it applies, or the ability to detect the location of the forehead and apply the Tilak in the correct position.
+   
        
