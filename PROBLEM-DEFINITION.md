@@ -39,5 +39,7 @@
     * time required for Tilak to apply should be less than 30 second
     * time required to build the devices 3 month
     
-     ## PROBLEM DEFINITION FOR CONSTRAINTS
+   ## PROBLEM DEFINITION FOR CONSTRAINTS
+      
+     Automatic Tilak applying bot machine that can apply Tilak (a type of mark or symbol often used in Hindu ceremonies) quickly and efficiently. The machine should have dimensions of 2 feet by 2 feet by 2 feet and be able to apply 200 ml of Tilak in less than 30 seconds. You have a budget of less than $4,000 and a timeline of three months to build the device.
        
