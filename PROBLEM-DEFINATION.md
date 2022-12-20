@@ -18,11 +18,18 @@
 | 15 | How should be your machine outer look ? | Aeshetic | YES | | |    
 | 16 | Should we indicate the tilak when it is empty ? | YES | YES | | |  
 
-       PROBLEM DEFINITION OF OBJECTIVE   
-  A lightweight, semi-automatic Tilak bot with a red orange color and an aesthetic design. The Tilak used is a liquid and the device has a direct  power supply. It also includes an indicator for storage and is user friendly. This Tilak bot can be used to apply the Tilak automatically and efficiently  
+  ## OBJECTIVES  
+     * Light weight  
+     * Tilak colour red and orange  
+     * Tilak used is liquid in nature 
+     * It has direct power supply 
+     * It is semiautomatic  
+     * It is user friendly
+     * Aeshetic  
+     * Indicator to show storage capacity  
+  
+ ## PROBLEM DEFINITION OF OBJECTIVE 
  
-       PROBLEM DEFINITION OF CONSTRAINT  
-The automatic Tilak machine has a dimensions of 2ft x 2ft x 2ft and a storage capacity of 200 ml. It can apply Tilak in just 1 minute and has a cost of less than 4000 rupees. It will take 3 months to build and has two designs for the stamp."        
-   
-      PROBLEM DEFINITION OF FUNCTION 
-The automatic tilak machine contains on and off mechanism that helps to apply tilak on the forehead of the devotees who visits temple or participating in pooja 
+
+
+      
