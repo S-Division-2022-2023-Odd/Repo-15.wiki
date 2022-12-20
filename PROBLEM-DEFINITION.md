@@ -32,6 +32,12 @@
    The automatic Tilak applying bot is a lightweight and compact device that is designed to apply Tilak efficiently and accurately. It is powered by a direct power supply and has an indicator to show the storage capacity of the Tilak liquid. The device is semi-automatic, meaning that it requires minimal user intervention to operate. It has a user-friendly design that is easy to use and has an aesthetic appearance, making it suitable for use in a variety of settings. The bot is made of a liquid Tilak substance that is red orange in color and is reliable and durable, ensuring consistent and effective performance." 
  
   ## CONSTRAINTS  
-    * 
-
-      
+    * budget is less than 4k.
+    * dimensions of the machine should be 2f*2ft*2ft
+    * there are two designs for Tilak stamp
+    * the quantity of Tilak should be 200 ml
+    * time required for Tilak to apply should be less than 30 second
+    * time required to build the devices 3 month
+    
+     ## PROBLEM DEFINITION FOR CONSTRAINTS
+       
