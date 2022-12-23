@@ -15,7 +15,10 @@ LINKS:
       1) https://youtu.be/Z7rvrAUaAg0.
       2) https://youtube.com/shorts/JkKGIqC0oRI?feature=share
 
-IMAGE:
+IMAGE: 
+  
+![image](https://user-images.githubusercontent.com/120157624/209260576-d5568c59-582e-42ea-bf0d-1fa518d9c0a2.png)
+
 
 
 
