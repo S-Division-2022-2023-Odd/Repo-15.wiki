@@ -11,5 +11,13 @@ FIBRE STICKS
 STAMPS
 TILAKS 
 
-##  MECHANISM :   
+##  MECHANISM :  
+  Mechanism and Robotics are the two vital and broader area of study and research within Mechanical Engineering. Mechanisms are used in variety of fixed motion generation applications in Engineering, where as Robots are used in applications where programmable motion is required. 
+ 
+## IMAGE : 
+![image](https://user-images.githubusercontent.com/120157624/209261385-d037f70a-4b30-45ba-b360-2fa80b331b0b.png)
+
+## LINK : 
+https://youtu.be/_B3gWd3A_SI
+
 
