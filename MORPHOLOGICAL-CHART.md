@@ -1,7 +1,2 @@
-| Sl no. | Sub function | Means 1 | Means 2 | Means 3 | 
-| ---| --------------| --------------------------- | ------------------------- | ---------------------------- | 
-| 01 | User interface | Red light| Audio | Vibration |  
-| 02 | Stamp design | Om tilak | Hanuman tilak | Krishna tilak |  
-| 03 | Detecting the instruction | IR sensor | Thermal sensor | EEG |  
-| 04 | Applying tilak | Simple crack mechanism | stamping mechanism | stamping mechanim | 
-| 05 | Used motors for tilak applying | Servo motors | DC motors | Stepeer motors |
+##  
+![image](https://user-images.githubusercontent.com/120157624/209460393-56edd0c6-5e6e-4272-abc3-041965dbf0cb.png)
