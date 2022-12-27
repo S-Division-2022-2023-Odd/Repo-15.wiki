@@ -2,6 +2,7 @@ POOJARI BOT:
 
 DESCRIPTION :
              A Tilak stamping machine as per vedic shastra. The tilak is of great spiritual consequence to hindus. Applied tilak on the forehead between the brows. It is a point of immense power and piety.
+           A machine was made by using the Slider crank mechanism for indexing purposes which reduces human interaction. The main objective was to make machinery for stamping and provide a machine with low cost, high accuracy, less floor area, and less interaction of human beings. As it comes under the Kinematics of Machinery. The slider-crank mechanism reduces the floor space while also making the loading, unloading, and indexing simple within one mechanism.                                                                                            
             Tilak makers are not very necessary to make tilak easily And tilak is a medium. It is a point of focus from where you can tap the incredible powers of design of tilak.
 
 COMPONENTS:
