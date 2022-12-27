@@ -14,11 +14,11 @@ COMPONENTS:
           5) Crack(stand)
 Advantages & Disadvantages
 *Stamping is faster and requires less labor and machine work, so it is the most cost-effective even in the metal forming method today.
-The perfect way to manufacture large quantities of products.
-The stamping process can be completed in less time as compared to stamping done by hand.
-Other mechanisms can be used by replacing the slider-crank mechanism. Compared to an automatic stamping machine, this machine is slow and less productive.
-The product finish is not so good when compared to the automatic stamping machine.
-An automated electric-powered stamping machine is a good option over a manually operated machine.
+*The perfect way to manufacture large quantities of products.
+*The stamping process can be completed in less time as compared to stamping done by hand.
+*Other mechanisms can be used by replacing the slider-crank mechanism. Compared to an automatic stamping machine, this machine is slow and less productive.
+*The product finish is not so good when compared to the automatic stamping machine.
+*An automated electric-powered stamping machine is a good option over a manually operated machine.
 
 
 
