@@ -12,7 +12,7 @@ COMPONENTS:
           3) Two millimeters wire.
           4) Twelve bolts.
           5) Crack(stand)
-Advantages & Disadvantages
+Advantages & Disadvantages:
 *Stamping is faster and requires less labor and machine work, so it is the most cost-effective even in the metal forming method today.
 *The perfect way to manufacture large quantities of products.
 *The stamping process can be completed in less time as compared to stamping done by hand.
