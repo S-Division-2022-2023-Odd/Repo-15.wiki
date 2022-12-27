@@ -43,3 +43,6 @@ PRINCIPLE:
 
 WORKING:
        We set up the machine according to the above image. Their is switch(on and off). When we starts the machine all plastic stick rotates. At the end of the machine there is a one stick(looks like alphabet L). This plastic stick once stamp in tilak container next one stamping the tilak on forehead between the brows.It is the working principle of stamping machine.
+
+Conclusion:
+So, to conclude in this stamping machine mechanism rotary motion is transmitted through the movable links using pins(rivets) which gets converted into stamping on the datum.
