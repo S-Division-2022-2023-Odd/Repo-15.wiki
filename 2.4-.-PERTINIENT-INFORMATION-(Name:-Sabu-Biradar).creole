@@ -30,9 +30,9 @@ LINKS:
       1) https://youtu.be/Z7rvrAUaAg0.
       2) https://youtube.com/shorts/JkKGIqC0oRI?feature=share
 
-IMAGE: 
-![image](https://user-images.githubusercontent.com/120157624/209261602-59ca4f84-9385-4b3a-8809-716324007fa1.png)
+IMAGE:  
 
+![image](https://user-images.githubusercontent.com/121287833/210003500-761e8da0-2ffb-4bec-90ba-33f18b8d1647.png)
 
 
 
