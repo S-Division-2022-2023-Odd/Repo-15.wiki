@@ -30,10 +30,11 @@ LINKS:
       1) https://youtu.be/Z7rvrAUaAg0.
       2) https://youtube.com/shorts/JkKGIqC0oRI?feature=share
 
+
 IMAGE:  
+![image](https://user-images.githubusercontent.com/121287833/210003778-067b408d-95b2-4336-a6a5-8e0e9d06302d.png)
 
-![image](https://user-images.githubusercontent.com/121287833/210003500-761e8da0-2ffb-4bec-90ba-33f18b8d1647.png)
-
+ 
 
 
 
