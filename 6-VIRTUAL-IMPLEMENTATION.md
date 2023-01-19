@@ -13,3 +13,5 @@
  | 10 | Bread Board | ---- | 01 | 80 |
 
 #02 FLOW CHART
+[IMAGE]
+![circuit diagram](https://user-images.githubusercontent.com/121287833/213555866-19a81f2e-b7ef-4ca9-b3e7-9ddbb4bfd353.jpg)
