@@ -11,3 +11,5 @@
  | 08 | Jumper wires | female to female and male to male| 10 and 10 | 50 |
  | 09 | Single strand Wires red yellow and black | ---- |  20 cm each	| 40 |
  | 10 | Bread Board | ---- | 01 | 80 |
+
+#02 FLOW CHART
