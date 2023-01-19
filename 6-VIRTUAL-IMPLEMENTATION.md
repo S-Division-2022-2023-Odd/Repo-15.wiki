@@ -1,3 +1,4 @@
+# BILL OF MATERIALS
 | SL.NO | Components | Description | QUANTITY REQUIRED | COST in ₹ | 
  |------ | ---------- | ---------- | ------------- | ----------|
  | 01 | DC motor |       | 02 | 120 |
