@@ -9,5 +9,4 @@
  | 07 | Nut and Bolt | 3mm  | 15 | 60 |
  | 08 | Jumper wires | female to female and male to male| 10 and 10 | 50 |
  | 09 | Single strand Wires red yellow and black | ---- |  20 cm each	| 40 |
- | 10 | speaker | ---- | 01 | 20 |
- | 11 | Bread Board | ---- | 01 | 80 |
+ | 10 | Bread Board | ---- | 01 | 80 |
