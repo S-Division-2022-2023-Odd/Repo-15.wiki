@@ -13,7 +13,7 @@
  | 10 | Bread Board | ---- | 01 |  |
  | 11 | Plastic Sticks | ---- | 06 | |
  | 12 | Container | Square (4cm*4cm*4cm) | 02 | Cutting and bending  |
- | 13 | Servo motor |    | 01 |  |
+ | 13 | Servo motor | 5gm-cm 90 degree   | 01 |  |
  | 14 | L Clamps |   | 06 |  |
  | 15 | LED lights |   | 01 |   | 
  | 16 | Conveyor belt | 34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
