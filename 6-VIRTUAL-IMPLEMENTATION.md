@@ -12,6 +12,6 @@
  | 09 | Single strand Wires red yellow and black | ---- |  20 cm each	| 40 |
  | 10 | Bread Board | ---- | 01 | 80 |
 
-#02 FLOW CHART
+#02 CIRCUIT DIAGRAM
 [IMAGE]
 ![circuit diagram](https://user-images.githubusercontent.com/121287833/213555866-19a81f2e-b7ef-4ca9-b3e7-9ddbb4bfd353.jpg)
