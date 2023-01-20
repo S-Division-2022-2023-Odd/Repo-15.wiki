@@ -1,9 +1,9 @@
 #01 BILL OF MATERIALS
-| SL.NO | Components | Description | QUANTITY REQUIRED | COST in ₹ | 
+| SL.NO | Components | Description | Quantity Required | Fabrication process if needed |
  |------ | ---------- | ---------- | ------------- | ----------|
- | 01 | DC motor |       | 02 | 120 |
- | 02 | IR Sensor |      |  02  | 50 | 
- | 03 | Arduino Mega 2560 |     | 01  | 1150 |
+ | 01 | DC motor | 12v,30rpm  | 01 |   |
+ | 02 | IR Sensor |      |  02  |  | 
+ | 03 | Arduino Mega  | AT2560  | 01  |   |
  | 04 |	2 channel relay module |	| 01 | 	70 |
  | 05 |	Adaptor	 | 12v and 5v adaptor | 01 | 150 | 
  | 06 | Acrylic sheets | thickness of 5mm | 01 | - |
@@ -12,6 +12,8 @@
  | 09 | Single strand Wires red yellow and black | ---- |  20 cm each	| 40 |
  | 10 | Bread Board | ---- | 01 | 80 |
  | 11 | Plastic Sticks | ---- | 06 | 100 |
+ | 12 | Container | Square (4cm*4cm*4cm) | 02 | 50 |
+ | 13 | Servo motor |    | 01 | 
 
 #02 CIRCUIT DIAGRAM
 
