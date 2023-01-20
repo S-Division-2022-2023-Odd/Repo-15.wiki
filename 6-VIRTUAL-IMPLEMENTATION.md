@@ -5,7 +5,7 @@
  | 02 | IR Sensor |      |  02  |  | 
  | 03 | Arduino Mega  | AT2560  | 01  |   |
  | 04 |	2 channel relay module | 	Tough, High Strength (40cm*25cm*20cm)	| 01 | 	Cutting and Bending |
- | 05 |	Adaptor	 | 12v and 5v adaptor | 01 |  | 
+ | 05 |	Adaptor	 | 12v and 5v adaptor | 02 |  | 
  | 06 | Acrylic sheets |  | 01 | Cutting and Bending |
  | 07 | Nut and Bolt | 3mm  | 15 |  |
  | 08 | Jumper wires | female to female and male to male| 10 and 10 |  |
@@ -18,7 +18,7 @@
  | 15 | LED lights | Red color  | 01 |   | 
  | 16 | Conveyor belt | 34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
  | 17 | Stamp Design | Krishna Tilak    | 01 |    |
- | 18 | Tilak | Color-Red,Orange | |  |
+ | 18 | Tilak | Color-Red, Orange | 200ml |  |
 
 #02 CIRCUIT DIAGRAM
 
