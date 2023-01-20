@@ -19,6 +19,6 @@
 ![circuit diagram](https://user-images.githubusercontent.com/121287833/213555866-19a81f2e-b7ef-4ca9-b3e7-9ddbb4bfd353.jpg)
 
 #03 FLOW CHART
-[IMAGE]
+
 ![Screenshot 2023-01-20 082410](https://user-images.githubusercontent.com/121287833/213608252-bc2786fe-dfd8-419a-812e-8d7777cb6268.png)
 
