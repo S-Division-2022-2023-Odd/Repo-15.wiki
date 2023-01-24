@@ -1,6 +1,5 @@
  #01 3-D MODEL
 
-![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
 base
 ![Screenshot_20230124_125642](https://user-images.githubusercontent.com/121287833/214236355-87cb2106-5848-49b3-9153-cca0d3870123.png)
 link 
@@ -39,7 +38,7 @@ roller
 #02 CIRCUIT DIAGRAM
 
 [IMAGE]
-![circuit diagram](https://user-images.githubusercontent.com/121287833/213555866-19a81f2e-b7ef-4ca9-b3e7-9ddbb4bfd353.jpg)
+
 
 #03 FLOW CHART
 
