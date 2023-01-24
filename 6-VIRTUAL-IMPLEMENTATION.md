@@ -8,6 +8,8 @@ link
 ![Screenshot_20230124_125751](https://user-images.githubusercontent.com/121287833/214236822-44f588ec-12fe-4b5d-b29e-ffa75180de10.png)
 tilak appling machine
 ![Screenshot_20230124_125858](https://user-images.githubusercontent.com/121287833/214236915-d72b21b3-ac80-44a5-b134-193860b503b0.png)
+roller
+![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
 
 
 
