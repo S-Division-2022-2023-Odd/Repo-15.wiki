@@ -32,3 +32,23 @@ T= F × R
  = 0.107676×9.8×
 
 
+DC motor sizing calculation for belt
+Volume of belt system=700cm^3
+Volume of Tilak container=6.28cm^3
+Total volume=706.28cm^3
+
+Mass=density*volume
+Mass=0.00118*706.28
+Mass=0.8334kg
+
+Force=mass*g
+Force=0.8334*9.8
+Force=8.167kgN
+
+Torque=force*radius
+Torque=8.167*0.2
+Torque=
+
+
+
+
