@@ -1,6 +1,6 @@
 #01 BILL OF MATERIALS
-| SL.NO | Components | Description | Quantity Required | Fabrication process if needed |
- |------ | ---------- | ---------- | ------------- | ----------|
+| SL.NO | Part Name |Material of the part | Description | Quantity Required | Fabrication process if needed |
+ |------ | ---------- | ---------- | ------------- | ---------- | ------- | 
  | 01 | DC motor | 12v,30rpm  | 01 |   |
  | 02 | IR Sensor |      |  02  |  | 
  | 03 | Arduino Mega  | AT2560  | 01  |   |
