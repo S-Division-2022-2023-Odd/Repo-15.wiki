@@ -16,10 +16,11 @@
  | 13 | Servo motor |  | 5gm-cm 90 degree   | 01 |  |
  | 14 | L Clamps | |    | 06 |  |
  | 15 | LED lights | |  Red color  | 01 |   | 
- | 16 | Conveyor belt | Rubber |  34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
+ | 16 | Conveyor belt | Rubber Sheet |  34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
  | 17 | Stamp Design | | Krishna Tilak    | 01 |    |
  | 18 | Tilak | |  Color-Red, Orange | 200ml |  |
-
+ | 19 | Base of the system | Foam Sheet | 40cm*10cm Thickness 10mm | 1 | Cutting |
+ 
 #02 CIRCUIT DIAGRAM
 
 [IMAGE]
