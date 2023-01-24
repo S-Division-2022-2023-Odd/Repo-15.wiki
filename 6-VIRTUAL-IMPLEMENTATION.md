@@ -38,6 +38,7 @@ roller
 #02 CIRCUIT DIAGRAM
 
 [IMAGE]
+![Screenshot_20230122_154102](https://user-images.githubusercontent.com/121287833/214237915-45316657-3efa-4860-9e2f-8996a9366473.png)
 
 
 #03 FLOW CHART
