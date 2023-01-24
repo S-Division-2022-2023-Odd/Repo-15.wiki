@@ -1,5 +1,6 @@
- 01 IMAGE 
-"C:\Users\OneDrive\Pictures\Screenshots\Screenshot_20230124_130343.png"
+ 01 3-D MODEL
+![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
+
 
 #01 BILL OF MATERIALS
 | SL.NO | Part Name |Material of the part | Description | Quantity Required | Fabrication process if needed |
