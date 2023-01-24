@@ -1,18 +1,29 @@
- #01 3-D MODEL
+ ## 01 3-D MODEL
 
-base
+# Base
 ![Screenshot_20230124_125642](https://user-images.githubusercontent.com/121287833/214236355-87cb2106-5848-49b3-9153-cca0d3870123.png)
-link 
+# Link 
 ![Screenshot_20230124_125603](https://user-images.githubusercontent.com/121287833/214236598-622499fc-e33e-42a8-922f-b7fa11a430d4.png)
 ![Screenshot_20230124_125751](https://user-images.githubusercontent.com/121287833/214236822-44f588ec-12fe-4b5d-b29e-ffa75180de10.png)
-tilak appling machine
+# Tilak appling machine
 ![Screenshot_20230124_125858](https://user-images.githubusercontent.com/121287833/214236915-d72b21b3-ac80-44a5-b134-193860b503b0.png)
-roller
+# Roller
 ![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
 
+## 02 CIRCUIT DIAGRAM
+
+# [IMAGE]
+![Screenshot_20230122_154102](https://user-images.githubusercontent.com/121287833/214237915-45316657-3efa-4860-9e2f-8996a9366473.png)
+
+## 03 FLOW CHART
+
+# [IMAGE]
+![Screenshot_20230122_210949](https://user-images.githubusercontent.com/121287833/214238206-6ebf45a6-4bf5-4c14-b40a-136bafcbb708.png)
 
 
-#04 BILL OF MATERIALS
+
+
+## 04 BILL OF MATERIALS
 | SL.NO | Part Name |Material of the part | Description | Quantity Required | Fabrication process if needed |
  |------ | ---------- | ---------- | ------------- | ---------- | ------- | 
  | 01 | DC motor |  |12v,30rpm  | 01 |   |
@@ -35,16 +46,5 @@ roller
  | 18 | Tilak | |  Color-Red, Orange | 200ml |  |
  | 19 | Base of the system | Foam Sheet | 40cm*10cm Thickness 10mm | 1 | Cutting |
  
-#02 CIRCUIT DIAGRAM
-
-[IMAGE]
-![Screenshot_20230122_154102](https://user-images.githubusercontent.com/121287833/214237915-45316657-3efa-4860-9e2f-8996a9366473.png)
-
-
-#03 FLOW CHART
-
  
-![Screenshot_20230122_210949](https://user-images.githubusercontent.com/121287833/214238206-6ebf45a6-4bf5-4c14-b40a-136bafcbb708.png)
-
-
 
