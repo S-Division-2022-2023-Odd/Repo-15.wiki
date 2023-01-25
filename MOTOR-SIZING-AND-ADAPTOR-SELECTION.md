@@ -24,12 +24,13 @@ Volume=25.94
 Torque=force × perpendicular distance
 Mass= distance × volume
 Density of acrylic sheet is 1200
-Total volume= 2.68+11.46×4+15.55+25.94
+Total volume= 2.68+11.46×4+25.94
 =89.73
 Mass=1200×89.73
     =0.107676kg
 T= F × R 
- = 0.107676×9.8×
+ = 0.107676×9800×0.27
+ =27.49 ~ (26r)
 
 
 DC motor sizing calculation for belt
@@ -46,9 +47,9 @@ Force=0.8334*9.8
 Force=8.167kgN
 
 Torque=force*radius
-Torque=8.167*0.2
-Torque=
-
+Torque=8.167*0.2*1.5
+Torque=2.45
+speed=2.45rpm
 
 
 
