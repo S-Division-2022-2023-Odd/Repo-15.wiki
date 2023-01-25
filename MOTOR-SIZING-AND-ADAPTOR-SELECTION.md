@@ -43,11 +43,15 @@ Mass=0.00118*706.28
 Mass=0.8334kg
 
 Force=mass*g
+
 Force=0.8334*9.8
+
 Force=8.167kgN
 
 Torque=force*radius
+
 Torque=8.167*0.2*1.5
+
 Torque=2.45
 speed=2.45rpm
 
