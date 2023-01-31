@@ -54,7 +54,7 @@ T= F × R
  =28 * 1.2
  =31.2kg-cm ~ (30rpm)
 
-Then the required motor is 30rpm
+Then the speed required motor is 30rpm
 
 
 ## calculation for tilak moving system
