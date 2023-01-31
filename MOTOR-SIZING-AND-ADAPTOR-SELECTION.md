@@ -73,7 +73,7 @@ Torque=force* perpendicular distance *co-efficient factor
 
 Torque=8.167*0.2*1.5
 
-Torque=2.4kg-cm
+Torque=2.4kg-cm (~2)
 
 Then the speed of the required motor is 100rpm
 
