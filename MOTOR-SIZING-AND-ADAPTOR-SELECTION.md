@@ -35,28 +35,47 @@ T= F × R
 
 #### calculation for tilak moving system
 
+
+
 Dimensions for belt system
 
+Length=20cm, width=0.5mm, height=5cm
+
 Volume of belt system=700cm^3
-Volume of Tilak container=6.28cm^3
-Total volume=706.28cm^3
+
+Dimensions for belt system
+
+Edge=2.5cm
+
+Volume of Tilak container=15.62cm^3
+
+
+
+Total volume=715.62cm^3
+
+
 
 Mass=density*volume
-Mass=0.00118*706.28
-Mass=0.8334kg
 
-Force=mass*g
+Mass=0.00118* 715.62
+
+Mass=0.8444kg
+
+
+Force=mass*acceleration due to gravity 
 
 Force=0.8334*9.8
 
-Force=8.167kgN
+Force=8.2757N
 
-Torque=force*radius
+
+Torque=force*perpendicular distance*co-efficient factor 
 
 Torque=8.167*0.2*1.5
 
-Torque=2.45
-speed=2.45rpm
+Torque=2.4kg-cm
+
+Then the speed of the required motor is 100rpm
 
 
 
