@@ -10,7 +10,7 @@
 # Roller
 ![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
 ### tilak applier with roller
-![Screenshot_20230131_153246](https://user-images.githubusercontent.com/121287833/215729858-1da411ee-aaef-4aff-bfa2-aa8a2f26a588.png)
+ ![Screenshot_20230131_233445](https://user-images.githubusercontent.com/121287833/215845666-6a4e55ae-165b-4dfc-9171-0b43f494f6d6.png)
 
 ## 02 CIRCUIT DIAGRAM
 
