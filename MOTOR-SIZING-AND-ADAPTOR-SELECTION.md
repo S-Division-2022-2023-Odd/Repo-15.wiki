@@ -111,7 +111,7 @@ Sl.no | Components | Quantities | Operating voltage | Operating current of each 
 01 | DC geared motors | 2 | 12V | 300mA | 300×2= 600mA
 02 | Arduino mega 2560 | 1 | 5V | 100mA | 100×1=100mA
 03 | LED lighting | 3 | 3.6v | 30mA | 30x3=90mA
-
+04 | IR sensor | 2 | 3.3v | 20mA | 20x2=40mA
 <!--EndFragment-->
 </body>
 </html>
