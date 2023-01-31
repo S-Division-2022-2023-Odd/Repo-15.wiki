@@ -33,7 +33,10 @@ T= F × R
  =27.49 ~ (26r)
 
 
-DC motor sizing calculation for belt
+#### calculation for tilak moving system
+
+Dimensions for belt system
+
 Volume of belt system=700cm^3
 Volume of Tilak container=6.28cm^3
 Total volume=706.28cm^3
