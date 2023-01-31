@@ -43,7 +43,7 @@ Length=20cm, width=0.5mm, height=5cm
 
 Volume of belt system=700cm^3
 
-Dimensions for belt system
+Dimensions for tilak container 
 
 Edge=2.5cm
 
