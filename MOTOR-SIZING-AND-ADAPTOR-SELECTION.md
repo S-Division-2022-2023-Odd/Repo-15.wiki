@@ -108,9 +108,9 @@ Then the speed of the required motor is 60rpm
 
 Sl.no | Components | Quantities | Operating voltage | Operating current of each component | Total current
 -- | -- | -- | -- | -- | --
-01 | DC geared motors | 1 | 12V | 300mA | 300×1= 300mA
+01 | DC geared motors | 2 | 12V | 300mA | 300×2= 600mA
 02 | Arduino mega 2560 | 1 | 5V | 100mA | 100×1=100mA
-03 | LED lighting | 1 | 3.6v | 30mA | 30x1=30mA
+03 | LED lighting | 3 | 3.6v | 30mA | 30x3=90mA
 
 <!--EndFragment-->
 </body>
