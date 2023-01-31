@@ -75,7 +75,7 @@ Torque=8.167* 0.2* 1.2
 
 Torque= 1.9kg-cm (~2)
 
-Then the speed of the required motor is 100rpm
+Then the speed of the required motor is 60rpm
 
 
 
