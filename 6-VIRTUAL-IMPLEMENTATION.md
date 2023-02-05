@@ -46,13 +46,15 @@
  | 14 | link 3|  Acrylic sheets | 250 * 20 * 3 (mm) | 01 | |
  | 15 | tilak applier |  Acrylic sheets | | 01 | | 
  | 16 | Tilak Container | Acrylic sheets  |  Square (4cm*4cm*4cm) | 02 | Cutting and bending  |
- | 17 | Servo motor |  | 5gm-cm 90 degree   | 01 |  |
- | 18 | L Clamps | |    | 06 |  |
- | 19 | LED lights | |  Red color  | 01 |   | 
- | 20 | Conveyor belt | Rubber Sheet |  34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
- | 21 | Stamp Design | | Krishna Tilak    | 01 |    |
- | 22 | Tilak | |  Color-Red, Orange | 200ml |  |
- | 23 | Base of the system | Foam Sheet | 40cm*10cm Thickness 10mm | 1 | Cutting |
+ | 17 | aluminum stand | aluminum c clamp | 180 * 5 * 3 | 01 |  |
+ | 18 | aluminum stand | aluminum c clamp | 160 * 3 * 3 | 02 |  |
+ | 19 | aluminum stand | aluminum c clamp | 120 * 5 * 3 | 01 |  |
+ | 20 | L Clamps | |    | 15 |  |
+ | 21 | LED lights | |  Red color  | 01 |   | 
+ | 22 | Conveyor belt | Rubber Sheet |  34cm long and 6cm width with high strength and rough surface | 01 | stitching | 
+ | 23 | Stamp Design | | Krishna Tilak    | 01 |    |
+ | 24 | Tilak | |  Color-Red, Orange | 200ml |  |
+ | 25 | Base of the system | Foam Sheet | 40cm*10cm Thickness 10mm | 1 | Cutting |
  
  
 
