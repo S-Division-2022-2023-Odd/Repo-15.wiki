@@ -1,4 +1,4 @@
-## 7 EMBODIED ENERGY
+## EMBODIED ENERGY
 |CONSUMABLES | LENGTH | WIDTH | THICKNESS | VOLUME | WEIGHT | QTY |TOTAL VOLUME | TOTAL WEIGHT | MJ/M^3 | MJ/KG | TOTAL ENERGY |
 |------------- | -- | -- | -- | -- | -- | -- | --- | ---- | --- | --- | --- |
 | ACRILYIC SHEET[link 1] | 0.15 | 0.02 | 0.003 | 9*10^-6 | 0.0108 | 04 | | 0.0432 | | 117 | 5.054 |
