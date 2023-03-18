@@ -1,4 +1,4 @@
- ## 01 3-D MODEL
+ ## 6.1 3-D MODEL
 
 # Base
 ![Screenshot_20230124_125642](https://user-images.githubusercontent.com/121287833/214236355-87cb2106-5848-49b3-9153-cca0d3870123.png)
@@ -11,7 +11,7 @@
 ![Screenshot_20230124_130343](https://user-images.githubusercontent.com/120150988/214235890-f06ed13c-618a-40a3-9589-0db6b42f8e60.png)
 ![image](https://user-images.githubusercontent.com/121287833/216513777-df3fb142-f1dc-4a83-ae7e-7e416b25d2c8.png)
 
-### tilak applier with roller
+# final prototype
  ![Screenshot_20230131_233445](https://user-images.githubusercontent.com/121287833/215845666-6a4e55ae-165b-4dfc-9171-0b43f494f6d6.png)
 
 ## 02 CIRCUIT DIAGRAM
